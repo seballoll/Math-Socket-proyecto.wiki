@@ -6,7 +6,7 @@ Cada casilla tiene un efecto distinto para la jugabilidad:
 1. La casilla de reto:
    > al caer en esta casilla envía un reto matemático al otro jugador, si lo responde bien mantiene su lugar sino retrocede una casilla.
 
-2. La casilla de tunel:
+2. La casilla de túnel:
    > al caer en esta casilla transporta al jugador de 1 a 3 casillas hacia adelante.
 
 3. La casilla de trampa:
@@ -42,22 +42,22 @@ A continuación se comenta en qué situación o parte del código se implementan
 
 
 ## Descripción detallada de los algoritmos desarrollados
-  Cada objetivo de este proyecto presento un reto mental a cada uno de los integrantes. Para poder resolver estos retos, fue necesaria la creacion de diversos algoritmos:
+  Cada objetivo de este proyecto presento un reto mental a cada uno de los integrantes. Para poder resolver estos retos, fue necesaria la creación de diversos algoritmos:
   *   ***Casilla de reto***
-  Este algoritmo consiste en mostrar la ventana de reto cuando un jugador cae en una casilla de reto. Esta ventana contiene una operacion, formada por dos numeros aleatorios entre 1 y 50, y un operador al azar, entre suma, resta, multiplicacion y division. Para la creacion de esta, se usaron varios elementos de Swing, ademas de 3 diferentes generadores de numeros aleatorios: los primeros dos definen los numeros que se usaran en la operacion y el tercero define cual operacion se usara. Luego se espera una respuesta por parte del jugador. Al recibir la respuesta, se envia al otro jugador un valor booleano segun corresponda, con el cual se define si el jugador se mantendra en su posicion o se movera hacia atras.
+  Este algoritmo consiste en mostrar la ventana de reto cuando un jugador cae en una casilla de reto. Esta ventana contiene una operación, formada por dos números aleatorios entre 1 y 50, y un operador al azar, entre suma, resta, multiplicación y división. Para la creación de esta, se usaron varios elementos de Swing, además de 3 diferentes generadores de números aleatorios: los primeros dos definen los números que se usaran en la operación y el tercero define cual operación se usara. Luego se espera una respuesta por parte del jugador. Al recibir la respuesta, se envía al otro jugador un valor booleano según corresponda, con el cual se define si el jugador se mantendrá en su posición o se moverá hacia atrás.
 
-  *   ***Casillas de tunel y trampa***
-  Estos algoritmos consisten en mover al jugador un cantidad aleatoria de espacios entre 1 y 3, dependiendo de cual sea: tunel mueve hacia adelante y trampa hacia atras. Para esto, solamente se mueve el jugador en la direccion que se necesite la cantidad aleatoria.
+  *   ***Casillas de túnel y trampa***
+  Estos algoritmos consisten en mover al jugador un cantidad aleatoria de espacios entre 1 y 3, dependiendo de cual sea: túnel mueve hacia adelante y trampa hacia atrás. Para esto, solamente se mueve el jugador en la dirección que se necesite la cantidad aleatoria.
   *   ***Ventana de inicio***
-  Consiste en una ventana creada con varios elementos de swing, en los cuales podran ingresar su nombre, y elegir si seran el servidor o cliente del juego. En el caso de elegir servidor, se esperara a que otro jugador elija ser cliente. Una vez hay un servidor y un cliente, se mueve a la pantalla de juego.
+  Consiste en una ventana creada con varios elementos de swing, en los cuales podrán ingresar su nombre, y elegir si serán el servidor o cliente del juego. En el caso de elegir servidor, se esperara a que otro jugador elija ser cliente. Una vez hay un servidor y un cliente, se mueve a la pantalla de juego.
   *   ***Ventana de juego***
-  Este algoritmo consiste en crear una lista doblemente enlazada, la cual consiste en un elemento inicial, 14 elementos aleatorios entre tunel, trampa y reto; y un elemento final. A partir de esta lista, es creada una cuadricula con botones, asociados a una matriz. Una vez creada, se posicionan ambos jugadores en la posicion inicial. Al hacer esto, los jugadores son asignados la posicion 0 en la lista doblemente enlazada. La comunicacion entre los jugadores se efectua por medio de sockets, donde el primer jugador es el servidor y el segundo el cliente.
+  Este algoritmo consiste en crear una lista doblemente enlazada, la cual consiste en un elemento inicial, 14 elementos aleatorios entre túnel, trampa y reto; y un elemento final. A partir de esta lista, es creada una cuadricula con botones, asociados a una matriz. Una vez creada, se posicionan ambos jugadores en la posición inicial. Al hacer esto, los jugadores son asignados la posición 0 en la lista doblemente enlazada. La comunicación entre los jugadores se efectúa por medio de sockets, donde el primer jugador es el servidor y el segundo el cliente.
   *   ***Lista doblemente enlazada***
-  Consiste en la creacion y asosiacion de nodos, el primer nodo creado se llamara la cabeza de la lista y el ultimo se llamara la cola. Cada nodo entre estos tiene un elemento siguiente y uno previo. Cada nodo tiene, ademas, un valor asociado aleatorio segun le corresponda entre trampa, tunel y reto.
+  Consiste en la creación y asociación de nodos, el primer nodo creado se llamara la cabeza de la lista y el ultimo se llamara la cola. Cada nodo entre estos tiene un elemento siguiente y uno previo. Cada nodo tiene, además, un valor asociado aleatorio según le corresponda entre trampa, túnel y reto.
   *   ***Jugadores***
-  La creacion de los jugadores consiste en cargar imagenes en ambos el cliente y el servidor asignarlos a la casilla inicial, y se les asigna el valor 0 en la lista. Vale recalcar que ambos jugadores tienen un valor "posicion", y que en el caso de ambos este tiene un valor de 0 inicialmente. Para el movimiento de los jugadores, se cambia el valor "posicion" y con esto se mueven dentro del tablero.
+  La creación de los jugadores consiste en cargar imágenes en ambos el cliente y el servidor asignarlos a la casilla inicial, y se les asigna el valor 0 en la lista. Vale recalcar que ambos jugadores tienen un valor "posición", y que en el caso de ambos este tiene un valor de 0 inicialmente. Para el movimiento de los jugadores, se cambia el valor "posición" y con esto se mueven dentro del tablero.
   *   ***Dado***
-  Este algoritmo determina la cantidad de casillas que se moveran los jugadores dentro del juego. Consiste en un generador de numeros aleatorios entre el 1 y el 4.
+  Este algoritmo determina la cantidad de casillas que se moverán los jugadores dentro del juego. Consiste en un generador de números aleatorios entre el 1 y el 4.
 ## Problemas encontrados
 
 * El layout de java swing es bastante complicado de usar sin agregar "layout manager" por lo que se decidió usar un layout para cada pantalla del proyecto, borderlayout y gridlayout para evitar complejidades, esto a cambio de estética para el juego.
