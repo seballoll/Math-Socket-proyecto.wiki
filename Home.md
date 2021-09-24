@@ -17,12 +17,13 @@ Cada casilla tiene un efecto distinto para la jugabilidad:
 ## Descripción de las estructuras de datos desarrolladas 
 >   Ante las diferentes variantes en la jugabilidad y las diferentes situaciones que se pueden gestar se toma cuenta el uso de diferentes de estructuras de datos para el manejo de datos que dentro del programa conciernen para dar la jugabilidad esperada. A continuación, se menciona las estructuras utilizadas:
 >  1.	Vector
-2.	Matriz 
-3.	Listas Enlazadas
+>  2.	Matriz 
+>  3.	Listas Enlazadas
 
->   De esta forma se implementa las diferentes estructuras que facilitan el desarrollo del proyecto, por consiguiente, se comenta en qué situación o parte del código se implementan las ya mencionadas estructuras:
+>   De esta forma se implementa las diferentes estructuras que facilitan el desarrollo del proyecto, por consiguiente, se comenta en qué situación o     
+ >  parte del código se implementan las ya mencionadas estructuras:
 >  Vector:
-Se implementa para adjuntar las imágenes utilizadas en el juego dentro de dicho vector y posteriormente la implementación de dichas imágenes mediante un recorrido en la interfaz grafica tomando en cuenta la asignación de casilla. 
+>  se implementa para adjuntar las imágenes utilizadas en el juego dentro de dicho vector y posteriormente la implementación de dichas imágenes mediante >  un recorrido en la interfaz grafica tomando en cuenta la asignación de casilla. 
 >   Matriz:
 Se implementa una matriz para la generación de casillas mediante dos recorridos al nivel de interfaz gráfica, esta matriz posee intervalos de números para generar la cantidad de casillas requeridas y con esto se puede hacer recorridos en posiciones requeridas, de esta forma se logra acceder a dichas casillas para administrar las diferentes acciones al caer el jugador en una determinada casilla.
 >   Listas enlazadas:
