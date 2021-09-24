@@ -1,6 +1,6 @@
 # Math-Socket
 
-Math socket es un proyecto de programación que se basa en un juego de mesa multijugador usando sockets de java. los jugadores se mueven a traves de un tablero con distintas casillas.
+Math socket es un proyecto de programación que se basa en un juego de mesa multijugador usando sockets de java donde los jugadores se mueven a través de un tablero con distintas casillas las cuales presentan diferentes situaciones para el jugador que afectan o potencian su avance en el camino a recorrer para llegar a la casilla final y obtener el gane, las casilla a avanzar por turno se definen mediante el lanzamiento de un dado.
 
 Cada casilla tiene un efecto distinto para la jugabilidad:
 1. La casilla de reto:
