@@ -14,6 +14,8 @@ Cada casilla tiene un efecto distinto para la jugabilidad:
 
 ## Diagrama de clases
 
+![diagrama de clases](https://i.ibb.co/fCzSBjw/diagrama-mathsocket-drawio.png)
+
 ## Descripción de las estructuras de datos desarrolladas 
  Ante las diferentes variantes en la jugabilidad y las diferentes situaciones que se pueden presentar se toma cuenta el uso de varias estructuras de datos para el manejo dentro del programa. A continuación, se menciona las estructuras utilizadas:
           
