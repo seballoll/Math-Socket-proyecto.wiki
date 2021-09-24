@@ -40,7 +40,7 @@ A continuación se comenta en qué situación o parte del código se implementan
 
 
 ## Descripción detallada de los algoritmos desarrollados
-
+  Cada objetivo de este proyecto presento un reto mental a cada uno de los integrantes. Para poder resolver estos retos, fue necesaria la creacion de diversos algoritmos:
   *   ***Casilla de reto***
   Este algoritmo consiste en mostrar la ventana de reto cuando un jugador cae en una casilla de reto. Esta ventana contiene una operacion, formada por dos numeros aleatorios entre 1 y 50, y un operador al azar, entre suma, resta, multiplicacion y division. Para la creacion de esta, se usaron varios elementos de Swing, ademas de 3 diferentes generadores de numeros aleatorios: los primeros dos definen los numeros que se usaran en la operacion y el tercero define cual operacion se usara. Luego se espera una respuesta por parte del jugador. Al recibir la respuesta, se envia al otro jugador un valor booleano segun corresponda, con el cual se define si el jugador se mantendra en su posicion o se movera hacia atras.
 
