@@ -15,12 +15,12 @@ Cada casilla tiene un efecto distinto para la jugabilidad:
 ## Diagrama de clases
 
 ## Descripción de las estructuras de datos desarrolladas 
-*    Ante las diferentes variantes en la jugabilidad y las diferentes situaciones que se pueden gestar se toma cuenta el uso de diferentes de estructuras de datos para el manejo de datos que dentro del programa conciernen para dar la jugabilidad esperada. A continuación, se menciona las estructuras utilizadas:
+ Ante las diferentes variantes en la jugabilidad y las diferentes situaciones que se pueden gestar se toma cuenta el uso de diferentes de estructuras de datos para el manejo de datos que dentro del programa conciernen para dar la jugabilidad esperada. A continuación, se menciona las estructuras utilizadas:
       1. ***Vector.***
       2.  ***Matriz.***
       3. ***Listas Enlazadas.***
 
-  *   De esta forma se implementa las diferentes estructuras que facilitan el desarrollo del proyecto, por consiguiente se comenta en qué situación o    parte del código se implementan las ya mencionadas estructuras:
+  De esta forma se implementa las diferentes estructuras que facilitan el desarrollo del proyecto, por consiguiente se comenta en qué situación o    parte del código se implementan las ya mencionadas estructuras:
 
   * ***Vector:***
     Se implementa para adjuntar las imágenes utilizadas en el juego dentro de dicho vector y posteriormente la implementación de dichas imágenes mediante 
