@@ -20,8 +20,7 @@ Cada casilla tiene un efecto distinto para la jugabilidad:
    *  2. Matriz 
    *  3. Listas Enlazadas
 
-  *   De esta forma se implementa las diferentes estructuras que facilitan el desarrollo del proyecto, por consiguiente se comenta en qué situación o     
-      parte del código se implementan las ya mencionadas estructuras:
+  *   De esta forma se implementa las diferentes estructuras que facilitan el desarrollo del proyecto, por consiguiente se comenta en qué situación o    parte del código se implementan las ya mencionadas estructuras:
 
   * Vector:
     Se implementa para adjuntar las imágenes utilizadas en el juego dentro de dicho vector y posteriormente la implementación de dichas imágenes mediante 
