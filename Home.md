@@ -32,7 +32,7 @@ Cada casilla tiene un efecto distinto para la jugabilidad:
   *   ***Listas enlazadas:***
   Mediante el uso de listas enlazadas se generan las situaciones para cada casilla las cuales están descritas como: túnel, reto, trampa y final. Estas asignaciones se identifican mediante el numero de casilla asignada alrededor del recorrido, además estas situaciones se generan de forma aleatoria para cada casilla dando así lugar de presentar situaciones diferentes para cada casilla en cada partida iniciada. 
 
-  *   Finalmente, al hacer la implementación de las diferentes estructuras de datos descriptas se logra la funcionalidad del juego y se cree que la implementación de estas facilita el manejo de datos para el desarrollo de las diferentes funcionalidades requeridas entorno al ambiente de ejecución correcta del juego.
+   Finalmente, al hacer la implementación de las diferentes estructuras de datos descriptas se logra la funcionalidad del juego y se cree que la implementación de estas facilita el manejo de datos para el desarrollo de las diferentes funcionalidades requeridas entorno al ambiente de ejecución correcta del juego.
 
 
 ## Descripción detallada de los algoritmos desarrollados
