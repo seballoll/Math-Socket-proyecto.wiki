@@ -59,3 +59,5 @@ A continuación se comenta en qué situación o parte del código se implementan
   *   ***Dado***
   Este algoritmo determina la cantidad de casillas que se moveran los jugadores dentro del juego. Consiste en un generador de numeros aleatorios entre el 1 y el 4.
 ## Problemas encontrados
+
+* El layout de java swing es bastante complicado de usar sin agregar "layout manager" por lo que se decidió usar un layout para cada pantalla del proyecto, borderlayout y gridlayout para evitar complejidades, esto a cambio de estética para el juego.
