@@ -62,4 +62,4 @@ A continuación se comenta en qué situación o parte del código se implementan
 
 * El layout de java swing es bastante complicado de usar sin agregar "layout manager" por lo que se decidió usar un layout para cada pantalla del proyecto, borderlayout y gridlayout para evitar complejidades, esto a cambio de estética para el juego.
 
-* Problemas de compatibilidad con las librerías en el momento de establecer las ilustraciones graficas de los jugadores sobre el tablero en una determinada casilla.
+* Envió de datos para las situaciones dadas en cada casilla a través de los sockets que permita la funcionalidad de dichas situaciones ante el movimiento de los jugadores.
