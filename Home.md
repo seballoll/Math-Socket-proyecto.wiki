@@ -56,6 +56,8 @@ A continuación se comenta en qué situación o parte del código se implementan
   Consiste en la creación y asociación de nodos, el primer nodo creado se llamara la cabeza de la lista y el ultimo se llamara la cola. Cada nodo entre estos tiene un elemento siguiente y uno previo. Cada nodo tiene, además, un valor asociado aleatorio según le corresponda entre trampa, túnel y reto.
   *   ***Jugadores***
   La creación de los jugadores consiste en cargar imágenes en ambos el cliente y el servidor asignarlos a la casilla inicial, y se les asigna el valor 0 en la lista. Vale recalcar que ambos jugadores tienen un valor "posición", y que en el caso de ambos este tiene un valor de 0 inicialmente. Para el movimiento de los jugadores, se cambia el valor "posición" y con esto se mueven dentro del tablero.
+  *   ***Movimiento de Jugadores***
+  Para el movimiento de los jugadores, se agrega una imagen a la posicion en el Array que corresponde a la posicion de cada jugador. Al tirar un dado, el valor de posicion cambia dentro de la matriz.
   *   ***Dado***
   Este algoritmo determina la cantidad de casillas que se moverán los jugadores dentro del juego. Consiste en un generador de números aleatorios entre el 1 y el 4.
 ## Problemas encontrados
